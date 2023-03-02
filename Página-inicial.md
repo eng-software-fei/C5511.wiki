@@ -16,7 +16,7 @@ Após o término da data do serviço contratado o guia é compensado
 O guia irá prover o preço de seus serviços 
 Conforme a avaliação de seus serviços, ele terá uma nota em seu perfil, composta do resultado das avaliações de seus clientes
 
-## Exceções:
+## Exceções
 No caso de cancelamento pelo cliente, até 10 dias antes, o cliente receberá reembolso total, 
 Dentro dos 10 dias, terá uma taxa fixa de 5% do valor da do serviço sobre os dias contratados, 
 E dentro do período acordado, será feito um acordo entre o cliente e o guia no qual caso não haja consenso, haverá a intervenção da empresa para resolver a situação 
