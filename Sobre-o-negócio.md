@@ -1,4 +1,4 @@
-# BRVIGUITHO (provisório )
+# MyGuide
  
 ## Software responsável por conectar o turista com o guia.
  
