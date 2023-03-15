@@ -15,7 +15,7 @@
 ## Guia
 
 * O guia (autônomo) provê as ferramentas necessárias 
-* Faz seu cadastro para ser um funcionário do nosso serviço
+* Faz seu cadastro para poder utilizar o serviço como guia
 * Após o término da data do serviço contratado o guia é compensado
 * O guia irá prover o preço de seus serviços 
 * Conforme a avaliação de seus serviços, ele terá uma nota em seu perfil, composta do resultado das avaliações de seus clientes
