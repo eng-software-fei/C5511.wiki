@@ -7,9 +7,9 @@
 
 * O cliente tem várias formas de se logar com contas que ele já possui (Gmail/Email, Apple ID, Facebook, Instagram, etc.)
 * Turista seleciona Guia de acordo com a localização, data e preço de sua preferência
-* Um acordo pode ser feito entre o turista e o guia e relação aos detalhes da viagem, como por exemplo, ter presença de condução, tempo que o serviço será necessário, tipo de turismo, preço etc.
+* Um acordo pode ser feito entre o turista e o guia e relação aos detalhes da viagem, como por exemplo, ter presença de condução, tempo que o serviço será necessário, tipo de turismo, preço, etc.
 * Realiza pagamento do serviço          
-* O cliente pode ao final de sua estadia prover uma avaliação conforme a opinião formada da qualidade do serviço prestado
+* O cliente ao final de sua estadia pode e escrever uma avaliação sobre a qualidade do serviço prestado
 	  
 
 ## Guia
