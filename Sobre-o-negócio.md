@@ -1,23 +1,23 @@
 # MyGuide
  
 ## Software responsável por conectar o turista com o guia.
- Nossa empresa tem como objetivo facilitar um segmento do mercado que pode ser muitas vezes a maior parte da renda de pequenas cidades ao redor do mundo. Contribuindo para a prosperidade do turismo, ajudando negócios locais e provendo um serviço útil para o viajante que não quer perder tempo de sua viagem procurando o lugar certo para jantar. Por meio de nosso negócio, o guia terá mais entrada de serviço por conta da maior exposição que seu negócio terá, quando ligado ao nosso hub.
+ Nossa empresa tem como objetivo facilitar um segmento do mercado que pode ser muitas vezes a maior parte da renda de pequenas cidades ao redor do mundo, contribuindo para a prosperidade do turismo, ajudando negócios locais e provendo um serviço útil para o viajante que não quer perder tempo de sua viagem procurando o lugar certo para jantar. Por meio de nosso negócio, o guia terá mais entrada de serviço por conta da maior exposição que seu negócio terá, quando ligado ao nosso hub.
 
 ## Turista
 
-* Turista aciona o serviço para encontrar um guia para o destino de sua viagem          
-* Um acordo é feito entre o turista e o guia dos particulares da viagem (presença de condução, tempo que o serviço será necessário, tipo de turismo, etc.)
+* O cliente tem várias formas de se logar com contas que ele já possui (Gmail/Email, Apple ID, Facebook, Instagram, etc.)
+* Turista seleciona Guia de acordo com a localização, data e preço de sua preferência
+* Um acordo pode ser feito entre o turista e o guia e relação aos detalhes da viagem, como por exemplo, ter presença de condução, tempo que o serviço será necessário, tipo de turismo, preço etc.
+* Realiza pagamento do serviço          
 * O cliente pode ao final de sua estadia prover uma avaliação conforme a opinião formada da qualidade do serviço prestado
-* O cliente tem várias formas de se cadastrar com contas que ele já possui (Gmail/Email, Apple ID, Facebook, Instagram, etc.)
-* O cartão de crédito ou débito é necessário para a confirmação da reserva do serviço
 	  
 
 ## Guia
-
-* O guia (autônomo) provê as ferramentas necessárias 
-* Faz seu cadastro para poder utilizar o serviço como guia
+* Define as datas em que está disponível para realizar o serviço
+* Define o preço
+* Aguarda a ser contratado
+* Realiza serviço
 * Após o término da data do serviço contratado o guia é compensado
-* O guia irá prover o preço de seus serviços 
 * Conforme a avaliação de seus serviços, ele terá uma nota em seu perfil, composta do resultado das avaliações de seus clientes
 
 
