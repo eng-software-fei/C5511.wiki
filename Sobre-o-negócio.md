@@ -29,7 +29,8 @@
 * Caso o guia cancele a o serviço antes da data de início, ele não será recompensado e o cliente receberá a taxa de reserva de volta 
 * Se for cancelado pelo guia durante o período ele receberá pelos dias de serviço, subtraindo uma taxa fixa de 5% do valor total
 
-##Regras de negócio
+
+## Regras de negócio
 
 Diagrama da ordem de negócio contendo todos os integrantes
 ![image](https://user-images.githubusercontent.com/126208099/225390945-e4e94c79-1579-40f7-ba4d-c9bef2211cea.png)
