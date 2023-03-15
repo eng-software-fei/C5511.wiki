@@ -9,5 +9,4 @@ O turista, na necessidade de saber mais sobre o lugar para onde vai viajar, pode
 Bruno Umeoka Higuti <br>
 Guilherme Bizon Jeronimo <br>
 Victor Martins Gnidarxic <br>
-Thomas  <br>
---links do LinkedIn (?) a ser preenchido --
+Thomas Alexander Ulrich <br>
