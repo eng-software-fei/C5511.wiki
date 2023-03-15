@@ -1,7 +1,7 @@
 # MyGuide
  
 ## Software responsável por conectar o turista com o guia.
- 
+ Nossa empresa tem como objetivo facilitar um segmento do mercado que pode ser muitas vezes a maior parte da renda de pequenas cidades ao redor do mundo. Contribuindo para a prosperidade do turismo, ajudando negócios locais e provendo um serviço útil para o viajante que não quer perder tempo de sua viagem procurando o lugar certo para jantar. Por meio de nosso negócio, o guia terá mais entrada de serviço por conta da maior exposição que seu negócio terá, quando ligado ao nosso hub.
 
 ## Turista
 
