@@ -20,18 +20,21 @@
 * Conforme a avaliação de seus serviços, ele terá uma nota em seu perfil, composta do resultado das avaliações de seus clientes.
 
 ## Exceções
-* Caso o Guie não aceite o serviço, será enviado uma resposta para o cliente e o mesmo será redirecionado para a lista de guias de acordo com os filtros que ele selecionou.
+* Caso o guia não aceite o serviço, será enviado uma resposta para o cliente e o mesmo será redirecionado para a lista de guias de acordo com os filtros que ele selecionou.
  
 ## Fluxos BPMNs
 
 BPMN - Guia registrando informações (Data, local e preço do serviço)
+
 ![image](https://user-images.githubusercontent.com/126208099/227801930-b9db59c2-0aec-43d3-878a-18fd076ca8dd.png)
 
 
 BPMN - Contratação Cliente/Guia
+
 ![image](https://user-images.githubusercontent.com/126208099/227802042-4ec50657-2f36-45b4-90a5-8b3d6c98d428.png)
 
 BPMN - FLuxo pagamento após confirmação Guia
+
 ![image](https://user-images.githubusercontent.com/126208099/227802084-ff5f0aaa-a251-438b-a6f1-24840d75b6e4.png)
 
 BPMN - Término de serviço
