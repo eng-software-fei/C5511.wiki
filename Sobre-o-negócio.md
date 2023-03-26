@@ -9,7 +9,7 @@
 * Após a seleção, o guia é notificado sobre o serviço e deve confirmar o serviço;
 * Após a confirmação do guia, o cliente deve fazer o pagamento do serviço;
 * Um acordo pode ser feito entre o turista e o guia e relação aos detalhes da viagem, como por exemplo, ter presença de condução, tempo que o serviço será necessário, tipo de turismo, preço, etc;        
-* O cliente ao final de sua viagem pode e escrever uma avaliação sobre a qualidade do serviço prestado;
+* O cliente ao final de sua viagem pode e escrever uma avaliação sobre a qualidade do serviço prestado.
 	  
 
 ## Guia
@@ -17,7 +17,7 @@
 * Sendo selecionado, o mesmo deve confirmar que irá prestar o serviço;
 * Entra em contato com o Cliente e realiza serviço;
 * Após o término da data do serviço contratado é realizado o pagamento do Guia;
-* Conforme a avaliação de seus serviços, ele terá uma nota em seu perfil, composta do resultado das avaliações de seus clientes;
+* Conforme a avaliação de seus serviços, ele terá uma nota em seu perfil, composta do resultado das avaliações de seus clientes.
 
 ## Exceções
 * Caso o Guie não aceite o serviço, será enviado uma resposta para o cliente e o mesmo será redirecionado para a lista de guias de acordo com os filtros que ele selecionou.
@@ -35,6 +35,7 @@ BPMN - FLuxo pagamento após confirmação Guia
 ![image](https://user-images.githubusercontent.com/126208099/227802084-ff5f0aaa-a251-438b-a6f1-24840d75b6e4.png)
 
 BPMN - Término de serviço
+
 ![image](https://user-images.githubusercontent.com/126208099/227802152-5811ad1c-4df6-44a4-a6a3-a7340475852d.png)
 
 
