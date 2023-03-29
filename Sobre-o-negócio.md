@@ -1,6 +1,6 @@
 # MyGuide
  
-## Software responsável por conectar o turistas com o guias.
+## Software responsável por conectar o turistas com o guias
  Bem-vindo ao MyGuide, nosso software tem como objetivo conectar turistas a guias locais experientes! Com o aumento do turismo em todo o mundo, muitas vezes pode ser difícil encontrar informações confiáveis e autênticas sobre as atrações locais. É por isso que criamos uma plataforma que conecta turistas a guias que conhecem bem a cidade ou região que estão visitando. Com nosso software, os turistas podem encontrar guias locais qualificados e experientes em poucos cliques, para que possam explorar a cidade com confiança e conhecer os pontos turísticos, histórias e cultura local de uma forma mais autêntica e agradável.
 
 ## Turista
@@ -33,7 +33,7 @@ BPMN - Contratação Cliente/Guia
 
 ![image](https://user-images.githubusercontent.com/126208099/227802042-4ec50657-2f36-45b4-90a5-8b3d6c98d428.png)
 
-BPMN - FLuxo pagamento após confirmação Guia
+BPMN - Fluxo pagamento após confirmação Guia
 
 ![image](https://user-images.githubusercontent.com/126208099/227802084-ff5f0aaa-a251-438b-a6f1-24840d75b6e4.png)
 
