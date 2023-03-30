@@ -41,7 +41,3 @@ BPMN - Término de serviço
 
 ![image](https://user-images.githubusercontent.com/126208099/227802152-5811ad1c-4df6-44a4-a6a3-a7340475852d.png)
 
-
-## Figma
-
- https://www.figma.com/file/AdOc5F7FmaxpZP0F0MZ5yx/My-Guide?node-id=1%3A4&t=8u0TUKrhETXrGMEz-1
