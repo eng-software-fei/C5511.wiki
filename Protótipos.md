@@ -13,11 +13,11 @@ Fluxo Completo
 ![figma](https://user-images.githubusercontent.com/126208099/228988816-5c71b21e-fe4d-46a1-9ed3-de2dd7df2cd1.png)
 
 
-![image](https://user-images.githubusercontent.com/126208099/228988968-d43f4700-b1d8-46d7-96a9-4c397a39c083.png)
+![image](https://user-images.githubusercontent.com/126208099/228989472-0ce20efc-0b88-484e-98da-c303b7e92457.png)
 
-![image](https://user-images.githubusercontent.com/126208099/228989015-98333fd0-5fc9-48a9-bd23-cfd3e872001f.png)
+![image](https://user-images.githubusercontent.com/126208099/228989553-5b1d9bbf-71f5-4244-a07b-9699d7998bae.png)
 
-![image](https://user-images.githubusercontent.com/126208099/228989060-33c9d55f-a519-4ad6-814b-0c97aae1f954.png)
+![image](https://user-images.githubusercontent.com/126208099/228989587-e4a9a2cb-1908-478b-9f66-2420afaa8496.png)
 
 
 
