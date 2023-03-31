@@ -27,4 +27,11 @@ Fluxo Completo
 ![image](https://user-images.githubusercontent.com/126208099/228990090-9eb6308b-a9da-45ef-9d37-64e21716b263.png)
 
 
+# Thomas Alexander Ulrich
+* Fluxo de confirmação de pagamento após confirmação do guia
+![image](https://user-images.githubusercontent.com/98496580/228994286-64689915-d836-4e55-8cc9-7c76451493c2.png)
+
+* Término do serviço e avaliação do lado do cliente
+![image](https://user-images.githubusercontent.com/98496580/228994543-ed994581-5afd-4008-8106-d12088159489.png)
+
 
