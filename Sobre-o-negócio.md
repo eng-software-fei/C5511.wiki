@@ -31,13 +31,12 @@ BPMN - Guia registrando informações (Data, local e preço do serviço)
 
 BPMN - Contratação Cliente/Guia
 
-![image](https://user-images.githubusercontent.com/126208099/227802042-4ec50657-2f36-45b4-90a5-8b3d6c98d428.png)
+![contratacaoGuiaeCliente](https://user-images.githubusercontent.com/126208099/233425880-9c97ae23-5205-4825-8ddb-403160935921.PNG)
 
-BPMN - Fluxo pagamento após confirmação Guia
 
-![image](https://user-images.githubusercontent.com/126208099/227802084-ff5f0aaa-a251-438b-a6f1-24840d75b6e4.png)
 
 BPMN - Término de serviço
 
-![image](https://user-images.githubusercontent.com/126208099/227802152-5811ad1c-4df6-44a4-a6a3-a7340475852d.png)
+![finalizacaoServico](https://user-images.githubusercontent.com/126208099/233426068-d78acf29-a6cb-402e-9869-2f8db547f1f7.PNG)
+
 
