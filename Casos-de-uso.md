@@ -1,6 +1,6 @@
 <h1>Disponibilidade Guia</h1>
 
-| First Header  | Second Header |
+|   | Finalização Serviço |
 | ------------- | ------------- |
 | Atores  | Guia/Cliente/Sistema  |
 | Súmario  | Realiza finalização do Serviço  |
