@@ -1,10 +1,5 @@
 <h1>Disponibilidade Guia</h1>
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 ![Disponibilidade Guia](https://user-images.githubusercontent.com/126208099/234716785-5eb8c616-ca91-459c-ac56-401dad7368ae.jpeg)
 
 
