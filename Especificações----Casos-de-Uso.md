@@ -1,4 +1,4 @@
-<h3>CSU04 Especificação Finalização Serviço - Victor Martins Gnidarxic<h3>
+<h3>CSU04 - Especificação Finalização Serviço - Victor Martins Gnidarxic<h3>
 
 |   | Finalização Serviço |
 | ------------- | ------------- |
