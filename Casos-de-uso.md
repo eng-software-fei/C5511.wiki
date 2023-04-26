@@ -1,4 +1,6 @@
 <h1>Disponibilidade Guia</h1>
+![Disponibilidade Guia](https://user-images.githubusercontent.com/126208099/234716785-5eb8c616-ca91-459c-ac56-401dad7368ae.jpeg)
+
 ![Disponibilidade Guia](https://user-images.githubusercontent.com/126208099/234716498-2f6cd5fc-30b1-4ea7-b0e5-b1df4104a108.jpeg)
 
 <h1>Pré-reserva</h1>
