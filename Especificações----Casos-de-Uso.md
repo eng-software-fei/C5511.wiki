@@ -12,10 +12,10 @@
 <h3>Fluxo Principal<h3>
 
 
-1.Guia envia a solicitação de encerramento do serviço.
-2.Sistema recebe o pedido de encerramento e verifica com o cliente do serviço relacionado se o mesmo foi encerrado.
-3.O cliente confirma que o serviço foi finalizado.
-4.Para todos os casos o sistema faz uma verificação se o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
-5.Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado.
-6.O sistema salva a proposta na base e o caso de uso é encerrado.
+1. Guia envia a solicitação de encerramento do serviço.
+2. Sistema recebe o pedido de encerramento e verifica com o cliente do serviço relacionado se o mesmo foi encerrado.
+3. O cliente confirma que o serviço foi finalizado.
+4. Para todos os casos o sistema faz uma verificação se o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
+5. Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado.
+6. O sistema salva a proposta na base e o caso de uso é encerrado.
 
