@@ -1,10 +1,15 @@
 <h1>Disponibilidade Guia</h1>
-
+| ------------- | ------------- |
 | Atores  | Guia/Cliente/Sistema  |
+| ------------- | ------------- |
 | Súmario  | Realiza finalização do Serviço  |
+| ------------- | ------------- |
 | Pré-Condições| Cliente ter feito uma reserva com algum Guia  |
+| ------------- | ------------- |
 | Pós-Condições  | Guia ter recebido pagamento e proposta salva na base  |
+| ------------- | ------------- |
 | Ponto de Inclusão  | Não há ponto de inclusão  |
+| ------------- | ------------- |
 | Ponto de Extensão  | Não há ponto de extensão  |
 
 
