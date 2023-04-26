@@ -9,8 +9,7 @@
 | Ponto de Inclusão  | Não há ponto de inclusão  |
 | Ponto de Extensão  | Não há ponto de extensão  |
 
-<h3>Fluxo Principal<h3>
-
+Fluxo Principal
 
 1. Guia envia a solicitação de encerramento do serviço.
 2. Sistema recebe o pedido de encerramento e verifica com o cliente do serviço relacionado se o mesmo foi encerrado.
