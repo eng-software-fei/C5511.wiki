@@ -2,7 +2,16 @@
 Feito no Figma
 
 * Guia registrando informações
-![image](https://user-images.githubusercontent.com/126208099/228986836-5dc61803-d677-4cbb-93b6-f178d304d5d1.png)
+
+![image](https://user-images.githubusercontent.com/98496580/234756646-8e075f37-8b6b-4ecb-bcaf-9f835f2dd584.png)
+
+<br>
+
+![image](https://user-images.githubusercontent.com/98496580/234756701-344d1bd0-367e-4905-9dc5-9836fdd8c0c3.png)
+
+<br>
+
+![image](https://user-images.githubusercontent.com/98496580/234756730-98a8dfcb-d571-4059-bc27-417f69d54da8.png)
 
 
 # Victor Martins Gnidarxic
