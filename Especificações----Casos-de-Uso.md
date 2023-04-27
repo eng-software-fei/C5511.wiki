@@ -130,9 +130,25 @@ Victor Martins Gnidarxic
 Fluxo Principal
 
 1. Guia envia a solicitação de encerramento do serviço.
-2. O sistema recebe a solicitação do Guia e confirma com o Cliente do serviço se o mesmo foi encerrado.
-3. O cliente confirma que o serviço foi finalizado.
-4. O sistema realiza uma verificação para garantir que o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
-5. Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado.
-6. O sistema salva a proposta na base e o caso de uso é encerrado.
+2. O sistema recebe a solicitação e verifica que o serviço preenchido existe.
+3. Após a verificação, o sistema confirma com o Cliente do serviço se o mesmo foi encerrado.
+4. O cliente confirma que o serviço foi finalizado.
+5. O sistema realiza uma verificação para garantir que o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
+6. Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado e notifica o mesmo.
+7. O sistema salva a proposta na base e o caso de uso é encerrado.
+
+
+Fluxo Alternativo
+
+1.1.0 O Guia envia a solicitação de encerramento de um serviço incorretamente. 
+2.1.0. O sistema verifica que o serviço não existe. 
+2.1.1. O sistema notifica o Guia o ocorrido. 
+2.1.2. Retorna ao passo 1 do Fluxo Principal.
+
+
+Fluxo de Exceção
+
+4.1.0. O Cliente informa que o serviço não foi finalizado.
+5.1.0. O Sistema verifica que o serviço não foi fializado com sucesso por ambas as partes (Guia e Cliente).
+5.1.1. Retorna passo 2.1.1 do Fluxo Alternativo.
 
