@@ -1,3 +1,41 @@
+<h3>CSU01 - Especificação de cadastramento de disponibilidade<h3>
+
+Guilherme Bizon Jeronymo
+
+|   |  Cadastramento de disponibilidade|
+| ------------- | ------------- |
+| Atores  | Guia/Sistema/Banco  |
+| Súmario  | Adicionar disponibilidade ao banco de dados  |
+| Pré-Condições| Não ter outra disponibilidade para a mesma data  |
+| Pós-Condições  |  Registrar no sistema  |
+| Ponto de Inclusão  | Não há ponto de inclusão  |
+| Ponto de Extensão  |  Não há ponto de extensão   |
+
+Fluxo Principal
+
+Entrar no sistema.
+Acessar a aba “Disponibilidades”.
+Clicar no botão “Adicionar Período”.
+Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
+Finalizar o registro com o botão “Confirmar”.
+Guia é notificado que o cadastro foi realizado com sucesso.
+
+<br>
+
+Fluxo Alternativo
+
+Entrar no sistema.
+Acessar a aba “Disponibilidades”.
+Clicar no botão “Adicionar Período”.
+Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
+Finalizar o registro com o botão “Confirmar”.
+Sistema nega a adição.
+Já existir uma disponibilidade para a data informada.
+Guia é notificado do erro.
+Retorna para a tela de adição
+
+<br>
+
 <h3>CSU03 - Especificação do Processo de Reserva<h3>
 
 Thomas Alexander Ulrich
