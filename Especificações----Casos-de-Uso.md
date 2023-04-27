@@ -55,5 +55,13 @@ Fluxo Principal
 3. O cliente confirma que o serviço foi finalizado.
 4. O sistema realiza uma verificação para garantir que o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
 5. Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado.
-6. O sistema salva a proposta na base e o caso de uso é encerrado.
+6. Sistema envia notificação de pagamento para o Guia
+7. O sistema salva a proposta na base e o caso de uso é encerrado.
+
+Fluxo Alternativo
+
+2.1 - O Guia envia a solicitação de encerramento de um serviço incorretamente.
+2.2 - O sistema verifica se o serviço existe.
+2.3 - O sistema notifica o Guia que o serviço não foi encontrado.
+2.4 - Retorna ao passo 1 do fluxo principal.
 
