@@ -22,7 +22,7 @@ Fluxo Principal
 
 <br>
 
-Fluxo Alternativo
+Fluxo de 
 
 1. Entrar no sistema.
 2. Acessar a aba “Disponibilidades”.
