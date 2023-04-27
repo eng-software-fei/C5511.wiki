@@ -5,7 +5,7 @@ Guilherme Bizon Jeronymo
 |   |  Cadastramento de disponibilidade|
 | ------------- | ------------- |
 | Atores  | Guia/Sistema/Banco  |
-| Súmario  | Adicionar disponibilidade ao banco de dados  |
+| Sumário  | Adicionar disponibilidade ao banco de dados  |
 | Pré-Condições| Não ter outra disponibilidade para a mesma data  |
 | Pós-Condições  |  Registrar no sistema  |
 | Ponto de Inclusão  | Não há ponto de inclusão  |
@@ -36,13 +36,13 @@ Fluxo Alternativo
 
 <br>
 
-<h3> CSU001 | Realização da Pré-reserva<h3>
+<h3> CSU02 | Realização da Pré-reserva<h3>
 <p>  Bruno Umeoka Higuti <p>
 
 |   | Pré-reserva |
 | ------------- | ------------- |
 | Atores  | Guia/Cliente/Sistema  |
-| Súmario  |Cliente realiza a data e local onde deseja ter um turista para guiá-lo e escolhe conforme o seu interesse  |
+| Sumário  |Cliente realiza a data e local onde deseja ter um turista para guiá-lo e escolhe conforme o seu interesse  |
 | Pré-Condições| Precisa ter  um guia no local e na data disponivel onde cliente filtrou|
 | Pós-Condições  | Guia aceita a solicitação do cliente |
 | Ponto de Inclusão  | Não há ponto de inclusão  |
@@ -65,7 +65,7 @@ Fluxo Principal
 9. Notificação é enviada ao guia ao ser selecionado por um cliente (A solicitação fica em uma aba do sistema)
 10. O cliente aguarda o guia aceitar ou recusar a sua solicitação. O caso de uso é encerrado
 
-Fluxos de exceção
+Fluxo Alternativo
 
 11. Não há um guia disponível para o cliente no local e data da sua pesquisa
 
@@ -84,7 +84,7 @@ Thomas Alexander Ulrich
 |   | Reserva |
 | ------------- | ------------- |
 | Atores  | Guia/Cliente/Sistema/Banco  |
-| Súmario  | Continuar o processo de reserva e pagamento do serviço  |
+| Sumário  | Continuar o processo de reserva e pagamento do serviço  |
 | Pré-Condições| Guia ter aceitado a oferta  |
 | Pós-Condições  |  O início do serviço pelo guia  |
 | Ponto de Inclusão  | Não há ponto de inclusão  |
@@ -121,7 +121,7 @@ Victor Martins Gnidarxic
 |   | Finalização Serviço |
 | ------------- | ------------- |
 | Atores  | Guia/Cliente/Sistema  |
-| Súmario  | Realizar finalização do Serviço  |
+| sumário| Realizar finalização do Serviço  |
 | Pré-Condições| Cliente ter feito uma reserva com algum Guia  |
 | Pós-Condições  | Guia ter recebido pagamento e proposta salva na base  |
 | Ponto de Inclusão  | Não há ponto de inclusão  |
