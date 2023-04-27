@@ -1,3 +1,24 @@
+<h3>CSU03 - Especificação do Processo de Reserva - Thomas Alexander Ulrich<h3>
+|   | Reserva |
+| ------------- | ------------- |
+| Atores  | Guia/Cliente/Sistema/Banco  |
+| Súmario  | Continuar o processo de reserva e pagamento do serviço  |
+| Pré-Condições| Guia ter aceitado a oferta  |
+| Pós-Condições  |  O início do serviço pelo guia  |
+| Ponto de Inclusão  | Não há ponto de inclusão  |
+| Ponto de Extensão  | Não há ponto de extensão  |
+
+Fluxo Principal
+
+1. O guia aceita a solicitação de serviço
+2. É registrado no sistema a ordem de serviço
+3. O cliente insere suas informações e realiza o pagamento
+4. O banco confirma o pagamento e envia o dinheiro ao site
+5. O sistema recebe o pagamento do serviço e registra a confirmação do serviço
+6. Inicia o serviço
+
+<br>
+
 <h3>CSU04 - Especificação Finalização Serviço - Victor Martins Gnidarxic<h3>
 
 |   | Finalização Serviço |
