@@ -31,7 +31,7 @@ Fluxo Alternativo
    * O usuário não tem fundos o bastante
    * Não foi inserido o método de pagamento correto (Por exemplo cartão de débito)
    * Erro no sistema do banco 
-5. O sistema mostrará ao usuário a mensagem de erro e dará a oportunidade de tentar novamente. Caso de uso é encerrado.
+5. O sistema mostrará ao usuário a mensagem de erro e dará a oportunidade de tentar novamente. Retorna ao passo 4.
 
 <br>
 
@@ -55,13 +55,5 @@ Fluxo Principal
 3. O cliente confirma que o serviço foi finalizado.
 4. O sistema realiza uma verificação para garantir que o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
 5. Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado.
-6. Sistema envia notificação de pagamento para o Guia
-7. O sistema salva a proposta na base e o caso de uso é encerrado.
-
-Fluxo Alternativo
-
-2.1 - O Guia envia a solicitação de encerramento de um serviço incorretamente.
-2.2 - O sistema verifica se o serviço existe.
-2.3 - O sistema notifica o Guia que o serviço não foi encontrado.
-2.4 - Retorna ao passo 1 do fluxo principal.
+6. O sistema salva a proposta na base e o caso de uso é encerrado.
 
