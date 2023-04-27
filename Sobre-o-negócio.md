@@ -37,6 +37,7 @@ BPMN - Contratação Cliente/Guia
 
 BPMN - Término de serviço
 
-![finalizacaoServico](https://user-images.githubusercontent.com/126208099/233426068-d78acf29-a6cb-402e-9869-2f8db547f1f7.PNG)
+![finalizacao](https://user-images.githubusercontent.com/126208099/235013577-c9f92fc8-2056-4711-88e3-9fe623d82ed1.PNG)
+
 
 
