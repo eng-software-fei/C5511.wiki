@@ -30,7 +30,7 @@ Fluxo Alternativo
 4. Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
 5. Finalizar o registro com o botão “Confirmar”.
 6. Sistema nega a adição.
-* Já existir uma disponibilidade para a data informada.
+    * Já existir uma disponibilidade para a data informada.
 7. Guia é notificado do erro.
 8. Retorna para a tela de adição
 
