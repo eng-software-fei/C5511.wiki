@@ -13,26 +13,26 @@ Guilherme Bizon Jeronymo
 
 Fluxo Principal
 
-Entrar no sistema.
-Acessar a aba “Disponibilidades”.
-Clicar no botão “Adicionar Período”.
-Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
-Finalizar o registro com o botão “Confirmar”.
-Guia é notificado que o cadastro foi realizado com sucesso.
+1. Entrar no sistema.
+2. Acessar a aba “Disponibilidades”.
+3. Clicar no botão “Adicionar Período”.
+4. Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
+5. Finalizar o registro com o botão “Confirmar”.
+6. Guia é notificado que o cadastro foi realizado com sucesso.
 
 <br>
 
 Fluxo Alternativo
 
-Entrar no sistema.
-Acessar a aba “Disponibilidades”.
-Clicar no botão “Adicionar Período”.
-Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
-Finalizar o registro com o botão “Confirmar”.
-Sistema nega a adição.
-Já existir uma disponibilidade para a data informada.
-Guia é notificado do erro.
-Retorna para a tela de adição
+1. Entrar no sistema.
+2. Acessar a aba “Disponibilidades”.
+3. Clicar no botão “Adicionar Período”.
+4. Passar as informações solicitadas (Local de serviço, data de início, data de término e valor da diária).
+5. Finalizar o registro com o botão “Confirmar”.
+6. Sistema nega a adição.
+* Já existir uma disponibilidade para a data informada.
+7. Guia é notificado do erro.
+8. Retorna para a tela de adição
 
 <br>
 
