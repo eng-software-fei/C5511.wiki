@@ -114,9 +114,9 @@ Fluxo Alternativo
 
 <br>
 
-<h3>CSU04 - Especificação Finalização Serviço<h3>
+### CSU04 - Especificação Finalização Serviço
 
-Victor Martins Gnidarxic
+### Victor Martins Gnidarxic
 
 |   | Finalização Serviço |
 | ------------- | ------------- |
@@ -141,14 +141,14 @@ Victor Martins Gnidarxic
 ### Fluxo Alternativo
 
 1.1.0 O Guia envia a solicitação de encerramento de um serviço incorretamente.
-2.1.0. O sistema verifica que o serviço não existe.
-2.1.1. O sistema notifica o Guia o ocorrido.
-2.1.2. Retorna ao passo 1 do Fluxo Principal.
+2.1.0 O sistema verifica que o serviço não existe.
+2.1.1 O sistema notifica o Guia o ocorrido.
+2.1.2 Retorna ao passo 1 do Fluxo Principal.
 
 
 ### Fluxo de Exceção
 
-4.1.0. O Cliente informa que o serviço não foi finalizado.
-5.1.0. O Sistema verifica que o serviço não foi fializado com sucesso por ambas as partes (Guia e Cliente).
-5.1.1. Retorna passo 2.1.1 do Fluxo Alternativo.
+4.1.0 O Cliente informa que o serviço não foi finalizado.
+5.1.0 O Sistema verifica que o serviço não foi fializado com sucesso por ambas as partes (Guia e Cliente).
+5.1.1 Retorna passo 2.1.1 do Fluxo Alternativo.
 
