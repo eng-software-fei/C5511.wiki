@@ -5,7 +5,7 @@
 
 <h3>Pré-reserva</h3>
 
-![Pré-reserva](https://user-images.githubusercontent.com/126208099/234716851-301c9546-690a-4305-8680-09a8c8b5b9e5.jpeg)
+![Pré-reserva](https://user-images.githubusercontent.com/126208099/234735308-1be7e98a-7ba0-4415-bc37-bc6606c879a4.png)
 
 
 <h3>Reserva</h3>
