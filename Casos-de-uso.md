@@ -9,7 +9,8 @@
 
 <p>Caso de uso 2 (CSU02)<p>
 
-![Pré-reserva](https://user-images.githubusercontent.com/126208099/234735308-1be7e98a-7ba0-4415-bc37-bc6606c879a4.png)
+![cceng](https://user-images.githubusercontent.com/126208099/235003720-d01c78ed-a48a-477c-b4be-dfc91b381e91.PNG)
+
 
 
 <h3>Reserva</h3>
