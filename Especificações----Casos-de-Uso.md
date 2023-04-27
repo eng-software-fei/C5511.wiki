@@ -127,7 +127,7 @@ Victor Martins Gnidarxic
 | Ponto de Inclusão  | Não há ponto de inclusão  |
 | Ponto de Extensão  | Não há ponto de extensão  |
 
-### Fluxo Principal
+Fluxo Principal
 
 1. Guia envia a solicitação de encerramento do serviço.
 
@@ -144,7 +144,7 @@ Victor Martins Gnidarxic
 7. O sistema salva a proposta na base e o caso de uso é encerrado.
 
 
-### Fluxo Alternativo
+Fluxo Alternativo
 
 1.1.0 O Guia envia a solicitação de encerramento de um serviço incorretamente.
 
@@ -154,7 +154,7 @@ Victor Martins Gnidarxic
 
 2.1.2 Retorna ao passo 1 do Fluxo Principal.
 
-### Fluxo de Exceção
+Fluxo de Exceção
 
 4.1.0 O Cliente informa que o serviço não foi finalizado.
 
