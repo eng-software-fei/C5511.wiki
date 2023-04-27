@@ -50,28 +50,32 @@ Fluxo Alternativo
 
 Fluxo Principal
 
-Sistema solicita os dados referentes a viagem que o cliente deseja (local, data de início e data de término)
-Cliente informa os dados da viagem que deseja realizar:
+1. Sistema solicita os dados referentes a viagem que o cliente deseja (local, data de início e data de término)
+2. Cliente informa os dados da viagem que deseja realizar:
 
-Cidade a ser visitada
-Data de Início e data de término 
+    * Cidade a ser visitada
+    * Data de Início e data de término 
 
-Sistema avalia os dados informados pelo cliente
-Sistema filtra os guias compatíveis com os dados informados pelo cliente
-Sistema exibe os guias compatíveis (Nome do guia, idade, especialidade e uma breve descrição de si e do seu conhecimento em determinada região)
-Cliente seleciona o guia de interesse
-Sistema exibe detalhes do guia selecionado
-Cliente escolhe o guia de interesse
-Notificação é enviada ao guia ao ser selecionado por um cliente (A solicitação fica em uma aba do sistema)
-O cliente aguarda o guia aceitar ou recusar a sua solicitação. O caso de uso é encerrado
+3. Sistema avalia os dados informados pelo cliente
+4. Sistema filtra os guias compatíveis com os dados informados pelo cliente
+5. Sistema exibe os guias compatíveis (Nome do guia, idade, especialidade e uma breve descrição de si e do seu conhecimento em determinada região)
+6. Cliente seleciona o guia de interesse
+7. Sistema exibe detalhes do guia selecionado
+8. Cliente escolhe o guia de interesse
+9. Notificação é enviada ao guia ao ser selecionado por um cliente (A solicitação fica em uma aba do sistema)
+10. O cliente aguarda o guia aceitar ou recusar a sua solicitação. O caso de uso é encerrado
+
 Fluxos de exceção
-	3a. Não há um guia disponível para o cliente no local e data da sua pesquisa
-		3a1. Sistema mostra a seguinte mensagem ‘Não há guias disponíveis’ 
-		3a2. Retorna ao passo 1 do fluxo principal
+
+11. Não há um guia disponível para o cliente no local e data da sua pesquisa
+
+    * 3a1. Sistema mostra a seguinte mensagem ‘Não há guias disponíveis’ 
+    * 3a2. Retorna ao passo 1 do fluxo principal
+
 	
 	
 
-<br>
+
 
 <h3>CSU03 - Especificação do Processo de Reserva<h3>
 
