@@ -16,7 +16,9 @@ Fluxo Principal
 3. O cliente insere suas informações e realiza o pagamento
 4. O banco confirma o pagamento e envia o dinheiro ao site
 5. O sistema recebe o pagamento do serviço e registra a confirmação do serviço
-6. Inicia o serviço
+6. Inicia o serviço. Caso de uso é encerrado.
+
+<br>
 
 Fluxo Alternativo
 
@@ -27,7 +29,7 @@ Fluxo Alternativo
    * O usuário não tem fundos o bastante
    * Não foi inserido o método de pagamento correto (Por exemplo cartão de débito)
    * Erro no sistema do banco 
-5. O sistema mostrará ao usuário a mensagem de erro e dará a oportunidade de tentar novamente
+5. O sistema mostrará ao usuário a mensagem de erro e dará a oportunidade de tentar novamente. Caso de uso é encerrado.
 
 <br>
 
