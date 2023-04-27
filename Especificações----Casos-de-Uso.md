@@ -1,4 +1,5 @@
-<h3>CSU03 - Especificação do Processo de Reserva - Thomas Alexander Ulrich<h3>
+<h3>CSU03 - Especificação do Processo de Reserva<h3>
+Thomas Alexander Ulrich
 
 |   | Reserva |
 | ------------- | ------------- |
@@ -33,7 +34,8 @@ Fluxo Alternativo
 
 <br>
 
-<h3>CSU04 - Especificação Finalização Serviço - Victor Martins Gnidarxic<h3>
+<h3>CSU04 - Especificação Finalização Serviço<h3>
+Victor Martins Gnidarxic
 
 |   | Finalização Serviço |
 | ------------- | ------------- |
