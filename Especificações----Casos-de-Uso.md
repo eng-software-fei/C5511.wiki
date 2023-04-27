@@ -34,7 +34,7 @@ Fluxo Principal
 Fluxo Principal
 
 1. Guia envia a solicitação de encerramento do serviço.
-2. Sistema recebe o pedido de encerramento e verifica com o cliente do serviço relacionado se o mesmo foi encerrado.
+2. Sistema recebe o pedido de encerramento do Guia e verifica com o Cliente do serviço envolvido se o mesmo foi encerrado.
 3. O cliente confirma que o serviço foi finalizado.
 4. Para todos os casos o sistema faz uma verificação se o serviço foi finalizado com sucesso por ambas as partes (Guia e Cliente).
 5. Com a resposta positiva de ambas as partes, o sistema realiza a liberação de pagamento para o Guia contratado.
