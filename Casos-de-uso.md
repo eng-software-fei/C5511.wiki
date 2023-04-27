@@ -10,10 +10,10 @@
 
 <h3>Reserva</h3>
 
-![Reserva](https://user-images.githubusercontent.com/126208099/234716880-a629c58e-1ce9-4421-9743-e68d43c08933.jpeg)
+![Reserva](https://user-images.githubusercontent.com/126208099/234735408-34392254-a216-48f7-a87d-ff46ea4f01d4.png)
 
 
 <h3>CSU04 - Finalização Serviço</h3>
 
-![Finalização Serviço](https://user-images.githubusercontent.com/126208099/234716937-fa4c2ce3-6042-489b-aa2b-c5ccb0015c1c.jpeg)
+![Finalização serviço](https://user-images.githubusercontent.com/126208099/234735451-dc592f55-4ed1-4d1b-bed4-b890c96a6dd5.png)
 
