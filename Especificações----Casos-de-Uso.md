@@ -22,7 +22,7 @@ Fluxo Principal
 
 <br>
 
-Fluxo de 
+Fluxo de Exceção
 
 1. Entrar no sistema.
 2. Acessar a aba “Disponibilidades”.
