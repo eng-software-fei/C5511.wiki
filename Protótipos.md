@@ -19,15 +19,19 @@ Feito no Figma
 BPMN - Contratação Cliente/Guia
 
 Fluxo Completo
-![figma](https://user-images.githubusercontent.com/126208099/228988816-5c71b21e-fe4d-46a1-9ed3-de2dd7df2cd1.png)
+![image](https://user-images.githubusercontent.com/98496580/234760705-ff77fc55-6c00-429c-be42-18258b58a4b4.png)
 
+![image](https://user-images.githubusercontent.com/98496580/234758909-8350b140-7c81-421f-b9b4-a19ad6091c91.png)
 
-![image](https://user-images.githubusercontent.com/126208099/228989472-0ce20efc-0b88-484e-98da-c303b7e92457.png)
+![image](https://user-images.githubusercontent.com/98496580/234759084-9899af56-ae9d-41c9-a05d-5590f4b4bd3f.png)
 
-![image](https://user-images.githubusercontent.com/126208099/228989553-5b1d9bbf-71f5-4244-a07b-9699d7998bae.png)
+<p>Guia<p>
 
-![image](https://user-images.githubusercontent.com/126208099/228989587-e4a9a2cb-1908-478b-9f66-2420afaa8496.png)
+![image](https://user-images.githubusercontent.com/98496580/234759634-067ec9b4-fdf8-4715-b716-22143810257d.png)
 
+<p>Cliente<p>
+
+![image](https://user-images.githubusercontent.com/98496580/234759811-404acced-e720-4afc-b1c8-4af1e68c22e9.png)
 
 
 
@@ -35,12 +39,15 @@ Fluxo Completo
 
 ![image](https://user-images.githubusercontent.com/126208099/228990090-9eb6308b-a9da-45ef-9d37-64e21716b263.png)
 
+![image](https://user-images.githubusercontent.com/98496580/234760893-212e23a5-f9cd-4984-a02a-2beaac09df85.png)
+
+![image](https://user-images.githubusercontent.com/98496580/234760941-8913ced8-23c7-427c-90a9-ff960a8ecc35.png)
+
 
 # Thomas Alexander Ulrich
-* Fluxo de confirmação de pagamento após confirmação do guia
-![image](https://user-images.githubusercontent.com/98496580/228994286-64689915-d836-4e55-8cc9-7c76451493c2.png)
+* Fluxo de pagamento após confirmação do guia
+![image](https://user-images.githubusercontent.com/98496580/234761742-9f94e2ff-5641-4409-9165-ae14f683dc28.png)
 
-* Término do serviço e avaliação do lado do cliente
-![image](https://user-images.githubusercontent.com/98496580/228994543-ed994581-5afd-4008-8106-d12088159489.png)
-
+* Confirmação do pagamento, término do serviço e avaliação do lado do cliente
+![image](https://user-images.githubusercontent.com/98496580/234761859-3744f255-3442-4d14-8f9f-d068e5f88326.png)
 
