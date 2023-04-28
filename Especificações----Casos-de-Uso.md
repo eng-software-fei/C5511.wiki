@@ -87,7 +87,7 @@ Thomas Alexander Ulrich
 | Sumário  | Continuar o processo de reserva e pagamento do serviço  |
 | Pré-Condições| Guia ter aceitado a oferta  |
 | Pós-Condições  |  O início do serviço pelo guia  |
-| Ponto de Inclusão  | Não há ponto de inclusão  |
+| Ponto de Inclusão  | CSU02  - Pré-Reserva  |
 | Ponto de Extensão  | Não há ponto de extensão  |
 
 Fluxo Principal
@@ -102,6 +102,14 @@ Fluxo Principal
 <br>
 
 Fluxo Alternativo
+
+1. O guia rejeita a solicitação de serviço
+   * 1a1. O sistema notifica o cliente que sua solicitação foi rejeitada
+   * 1a2. Retorna ao CSU02
+
+<br>
+
+Fluxo de Exceção
 
 1. O guia aceita a solicitação de serviço
 2. É registrado no sistema a ordem de serviço
