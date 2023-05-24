@@ -1,0 +1,1 @@
+Diagrama de domínio feito baseado nos casos de uso e nos fluxos BPMN
