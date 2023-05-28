@@ -1,4 +1,4 @@
-Sequência | Caso de uso CSU04 | Finaliza Serviço
+### Sequência - CSU04 - Especificação Finalização Serviço
 
 Victor Martins Gnidarxic
 
