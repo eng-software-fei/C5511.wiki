@@ -1,3 +1,13 @@
+### Sequência - CSU03 - Especificação do Processo de Reserva
+
+Thomas Alexander Ulrich
+
+![image](https://github.com/eng-software-fei/C5511/assets/98496580/564a76c5-9a20-456c-a260-7f6f0e0016eb)
+
+
+***
+
+
 ### Sequência - CSU04 - Especificação Finalização Serviço
 
 Victor Martins Gnidarxic
