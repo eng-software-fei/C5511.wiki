@@ -2,7 +2,7 @@
 
 Bruno Umeoka Higuti
 
-![image](https://github.com/eng-software-fei/C5511/assets/126208099/34fb382c-5d68-498f-b03f-febed7e452ae)
+![Guia](https://github.com/eng-software-fei/C5511/assets/126208099/694a843b-c5a3-4ef4-8b45-efd60298ddb5)
 
 
 ### Sequência - CSU03 - Especificação do Processo de Reserva
