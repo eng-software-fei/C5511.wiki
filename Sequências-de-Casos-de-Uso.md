@@ -1,3 +1,10 @@
+### Sequência - CSU02 - Especificação do Processo de Pré - Reserva
+
+Bruno Umeoka Higuti
+
+![image](https://github.com/eng-software-fei/C5511/assets/126208099/34fb382c-5d68-498f-b03f-febed7e452ae)
+
+
 ### Sequência - CSU03 - Especificação do Processo de Reserva
 
 Thomas Alexander Ulrich
