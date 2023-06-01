@@ -36,7 +36,7 @@ Fluxo de Exceção
 
 <br>
 
-<h3> CSU02 | Realização da Pré-reserva<h3>
+<h3> CSU02 | Especificação do Processo de Pré-reserva<h3>
 <p>  Bruno Umeoka Higuti <p>
 
 |   | Pré-reserva |
